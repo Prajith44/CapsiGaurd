@@ -132,14 +132,6 @@ CapsiGuard/
 
 ---
 
-## 👨‍💻 Author
-
-**Prajith Poojary**
-
-Bachelor of Engineering in Artificial Intelligence & Machine Learning
-
-GitHub: https://github.com/Prajith44
-
 ---
 
 ## 📜 License
